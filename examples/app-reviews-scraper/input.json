@@ -1,0 +1,10 @@
+{
+  "apps": [
+    "https://play.google.com/store/apps/details?id=com.spotify.music",
+    "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580"
+  ],
+  "maxReviewsPerApp": 50,
+  "countries": [
+    "us"
+  ]
+}

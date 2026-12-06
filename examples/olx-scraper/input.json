@@ -1,0 +1,9 @@
+{
+  "searchQueries": [
+    "iphone 13"
+  ],
+  "maxListingsPerSearch": 50,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

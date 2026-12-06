@@ -1,0 +1,9 @@
+{
+  "locations": [
+    "Lisbon, Portugal"
+  ],
+  "maxHotelsPerSearch": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

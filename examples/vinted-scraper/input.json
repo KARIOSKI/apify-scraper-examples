@@ -1,0 +1,9 @@
+{
+  "searchQueries": [
+    "nike air force"
+  ],
+  "maxItemsPerSearch": 50,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

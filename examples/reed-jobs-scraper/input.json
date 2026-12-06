@@ -1,0 +1,10 @@
+{
+  "keywords": [
+    "data engineer"
+  ],
+  "location": "London",
+  "maxJobsPerSearch": 25,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

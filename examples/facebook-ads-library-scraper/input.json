@@ -1,0 +1,9 @@
+{
+  "searchQueries": [
+    "nike"
+  ],
+  "maxAdsPerSearch": 30,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

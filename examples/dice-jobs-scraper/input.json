@@ -1,0 +1,9 @@
+{
+  "keywords": [
+    "python developer"
+  ],
+  "maxJobsPerSearch": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

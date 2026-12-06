@@ -1,0 +1,8 @@
+{
+  "categories": [
+    "electronics"
+  ],
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

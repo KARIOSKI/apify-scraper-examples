@@ -1,0 +1,9 @@
+{
+  "searchQueries": [
+    "wireless earbuds"
+  ],
+  "maxProductsPerSearch": 60,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "startUrls": [
+    "https://www.youtube.com/@mkbhd",
+    "@veritasium"
+  ],
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}

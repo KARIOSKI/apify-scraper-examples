@@ -1,0 +1,13 @@
+{
+  "keywords": [
+    "accountant"
+  ],
+  "countries": [
+    "uae",
+    "saudi-arabia"
+  ],
+  "maxJobsPerSearch": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

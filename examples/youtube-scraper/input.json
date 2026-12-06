@@ -1,0 +1,12 @@
+{
+  "searchQueries": [
+    "rust programming tutorial"
+  ],
+  "maxResults": 10,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}

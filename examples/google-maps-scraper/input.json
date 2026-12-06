@@ -1,0 +1,8 @@
+{
+  "searchQueries": [
+    "coffee"
+  ],
+  "location": "Paris, France",
+  "maxPlacesPerSearch": 10,
+  "enrichContacts": true
+}

@@ -1,0 +1,9 @@
+{
+  "urls": [
+    "https://open.spotify.com/playlist/37i9dQZEVXbMDoHDwVN2tF",
+    "https://open.spotify.com/album/1NAmidJlEaVgA3MpcPFYGq"
+  ],
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

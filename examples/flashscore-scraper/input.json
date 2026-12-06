@@ -1,0 +1,9 @@
+{
+  "sports": [
+    "football"
+  ],
+  "maxMatches": 200,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

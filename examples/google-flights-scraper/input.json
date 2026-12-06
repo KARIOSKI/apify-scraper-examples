@@ -1,0 +1,15 @@
+{
+  "origins": [
+    "JFK"
+  ],
+  "destinations": [
+    "LHR"
+  ],
+  "departureDates": [
+    "+30"
+  ],
+  "maxFlightsPerSearch": 15,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

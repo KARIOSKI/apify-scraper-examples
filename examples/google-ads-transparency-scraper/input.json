@@ -1,0 +1,9 @@
+{
+  "advertisers": [
+    "nike.com"
+  ],
+  "maxAdsPerAdvertiser": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": false
+  }
+}

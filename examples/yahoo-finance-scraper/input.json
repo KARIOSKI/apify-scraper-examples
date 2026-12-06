@@ -1,0 +1,10 @@
+{
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA"
+  ],
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

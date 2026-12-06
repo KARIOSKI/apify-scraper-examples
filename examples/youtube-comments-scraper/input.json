@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  ],
+  "maxComments": 50,
+  "includeReplies": true,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}

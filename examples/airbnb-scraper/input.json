@@ -1,0 +1,9 @@
+{
+  "locations": [
+    "Barcelona, Spain"
+  ],
+  "maxListingsPerSearch": 20,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

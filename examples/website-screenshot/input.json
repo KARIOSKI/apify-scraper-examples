@@ -1,0 +1,10 @@
+{
+  "urls": [
+    "https://apify.com",
+    "stripe.com"
+  ],
+  "devices": [
+    "desktop",
+    "mobile"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "searchQueries": [
+    "data engineer"
+  ],
+  "location": "Germany",
+  "maxJobsPerSearch": 10,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "searchQueries": [
+    "wireless earbuds"
+  ],
+  "maxItemsPerSearch": 10,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ],
+    "apifyProxyCountry": "US"
+  }
+}

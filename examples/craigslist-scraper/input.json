@@ -1,0 +1,9 @@
+{
+  "cities": [
+    "sfbay"
+  ],
+  "maxListingsPerSearch": 25,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}
